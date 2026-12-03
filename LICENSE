@@ -1,21 +1,39 @@
-MIT License
+OGWEPA PROPRIETARY NON-COMMERCIAL LICENSE
 
-Copyright (c) 2026 Ogwepa
+Copyright (c) 2026 Ogwepa. All rights reserved.
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+This software, including its source code, object code, documentation, designs, and related materials (the “Software”), is proprietary and is not released under the MIT License or any other open-source license.
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+1. Limited non-commercial permission
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+Subject to these terms, Ogwepa grants you a limited, revocable, non-exclusive, non-transferable permission to access, run, reproduce, and modify the Software solely for your own personal, educational, research, or internal evaluation purposes that are not commercial. This permission does not authorize publication, sublicensing, resale, external distribution, or making the Software or a derivative available as a service to third parties.
+
+2. Commercial use requires written permission
+
+You must not use, reproduce, modify, distribute, host, sublicense, sell, or otherwise exploit the Software for any commercial purpose without Ogwepa’s prior written permission. Commercial purposes include use in connection with a paid or revenue-generating product or service, business operations, client work, consulting, resale, or providing hosted access to third parties. Contact Ogwepa at info@ogwepa.com.ng to request permission. No permission is granted by silence, possession of a copy, or access to a repository.
+
+3. Restrictions and ownership
+
+Except for the limited permission expressly granted above, no rights or licenses are granted by implication, estoppel, or otherwise. You must not remove or obscure copyright, trademark, or proprietary notices. Ogwepa and its licensors retain all right, title, and interest in the Software and all associated intellectual-property rights.
+
+4. Third-party components
+
+Components identified as third-party materials remain subject to their own licenses. This license does not replace or restrict rights granted directly by the applicable third-party license. You are responsible for reviewing and complying with those licenses.
+
+5. Data protection
+
+If the Software is used to process personal data, each relevant organization and person remains responsible for determining and meeting its own obligations under applicable law, including the Nigeria Data Protection Act, 2023 (Act No. 37 of 2023), and applicable regulations, codes, and guidance. This license is not legal advice, does not establish a lawful basis for processing, and does not represent or guarantee that the Software or any deployment complies with data-protection law. The parties’ roles and responsibilities as data controller, data processor, or otherwise depend on the facts and applicable law and are not determined by this license alone.
+
+6. No warranty and limitation of liability
+
+TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, THE SOFTWARE IS PROVIDED “AS IS” AND “AS AVAILABLE,” WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, WHETHER EXPRESS, IMPLIED, OR STATUTORY, INCLUDING WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, TITLE, AND NON-INFRINGEMENT. TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, OGWEPA WILL NOT BE LIABLE FOR ANY INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, CONSEQUENTIAL, OR PUNITIVE DAMAGES, OR FOR LOSS OF PROFITS, REVENUE, DATA, OR BUSINESS, ARISING OUT OF OR RELATED TO THE SOFTWARE OR THIS LICENSE. NOTHING IN THIS LICENSE EXCLUDES LIABILITY THAT CANNOT LAWFULLY BE EXCLUDED.
+
+7. Termination
+
+This permission terminates automatically if you breach these terms. Upon termination, you must stop using the Software and destroy copies in your possession or control, except to the extent retention is required by law. Sections concerning ownership, restrictions, data protection, warranty, liability, and applicable rights survive termination as necessary to give them effect.
+
+8. Governing law
+
+This license is governed by the laws of the Federal Republic of Nigeria, without limiting any mandatory rights or protections that apply under law. Any dispute is subject to the jurisdiction of the competent courts of Nigeria.
+
+For commercial licensing or other written authorization, contact info@ogwepa.com.ng.
